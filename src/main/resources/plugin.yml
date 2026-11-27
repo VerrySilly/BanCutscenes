@@ -1,0 +1,6 @@
+name: NothingPlugin
+version: '${version}'
+main: com.example.nothingplugin.NothingPlugin
+api-version: '1.21'
+description: Empty starter plugin — loads and does nothing.
+author: you

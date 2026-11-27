@@ -1,0 +1,40 @@
+name: BanCutscenes
+version: '${version}'
+main: com.example.bancutscenes.BanCutscenesPlugin
+api-version: '1.21'
+description: Cinematic ban cutscenes on top of EssentialsX /ban (e.g. /ban <player> <reason> guillotine).
+author: VerrySilly
+softdepend: [Essentials]
+commands:
+  panel:
+    description: Open the admin panel (ban, kick, mute, jail, unban, unmute, unjail)
+    usage: /panel
+    permission: bancutscene.banpanel
+permissions:
+  bancutscene.*:
+    description: Allows using every cutscene at once (you still need essentials.ban / essentials.kick)
+    default: op
+  bancutscene.banpanel:
+    description: Allows opening /panel (each category also needs its own permission below)
+    default: op
+  bancutscene.banpanel.ban:
+    description: Ban category of /panel
+    default: op
+  bancutscene.banpanel.kick:
+    description: Kick category of /panel
+    default: op
+  bancutscene.banpanel.mute:
+    description: Mute category of /panel
+    default: op
+  bancutscene.banpanel.jail:
+    description: Jail category of /panel
+    default: op
+  bancutscene.banpanel.unban:
+    description: Unban option of /panel
+    default: op
+  bancutscene.banpanel.unmute:
+    description: Unmute option of /panel
+    default: op
+  bancutscene.banpanel.unjail:
+    description: Unjail option of /panel
+    default: op

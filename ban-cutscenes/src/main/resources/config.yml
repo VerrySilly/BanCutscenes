@@ -1,0 +1,232 @@
+default-reason: "Executed by the guillotine"
+default-ban-reason: "Banned"
+default-kick-reason: "Kicked"
+
+panel:
+  default-seconds: 6
+  durations: ["30m", "1h", "6h", "1d", "3d", "7d", "14d", "30d"]
+
+default-reason-guillotine: "Executed by the guillotine"
+default-reason-archer: "Shot by the archer"
+default-reason-meteor: "Crushed by a meteor"
+default-reason-elytramace: "Smashed by Wemmbu"
+default-reason-smite: "Struck down by lightning"
+default-reason-warden: "Sonic-boomed by the Warden"
+default-reason-blackhole: "Swallowed by a black hole"
+default-reason-anvil: "Flattened by an anvil"
+default-reason-ascension: "Ascended to the heavens"
+default-reason-tornado: "Blown away by a tornado"
+default-reason-fireworks: "Sent off with a bang"
+default-reason-freeze: "Frozen solid"
+default-reason-tusk: "Spun into oblivion by Tusk ACT 4"
+default-reason-ghast: "Fireballed by the ghasts"
+default-reason-enderdragon: "Breathed on by the Ender Dragon"
+
+default-kick-reason-guillotine: "Beheaded by the guillotine"
+default-kick-reason-archer: "Shot by the archer"
+default-kick-reason-meteor: "Crushed by a meteor"
+default-kick-reason-elytramace: "Smashed by Wemmbu"
+default-kick-reason-smite: "Struck down by lightning"
+default-kick-reason-warden: "Sonic-boomed by the Warden"
+default-kick-reason-blackhole: "Swallowed by a black hole"
+default-kick-reason-anvil: "Flattened by an anvil"
+default-kick-reason-ascension: "Called up to the heavens"
+default-kick-reason-tornado: "Swept away by a tornado"
+default-kick-reason-fireworks: "Launched into the sky"
+default-kick-reason-freeze: "Shattered by absolute zero"
+default-kick-reason-tusk: "Sent flying by Tusk ACT 4"
+default-kick-reason-ghast: "Blasted by a ghast volley"
+default-kick-reason-enderdragon: "Scorched by the Ender Dragon"
+
+guillotine:
+  lightning: true
+  aftermath-ticks: 40
+
+archer:
+  distance: 24
+  speed: 1.1
+  slow-zone: 12
+  corkscrew: true
+  lightning: true
+  aftermath-ticks: 70
+
+meteor:
+  lightning: true
+  aftermath-ticks: 50
+
+elytramace:
+  lightning: true
+  aftermath-ticks: 50
+
+smite:
+  aftermath-ticks: 40
+
+warden:
+  aftermath-ticks: 70
+
+blackhole:
+  aftermath-ticks: 40
+
+anvil:
+  aftermath-ticks: 50
+
+ascension:
+  aftermath-ticks: 50
+
+tornado:
+  aftermath-ticks: 40
+
+fireworks:
+  aftermath-ticks: 50
+
+freeze:
+  aftermath-ticks: 50
+
+tusk:
+  aftermath-ticks: 40
+
+ghast:
+  aftermath-ticks: 60
+
+enderdragon:
+  aftermath-ticks: 60
+
+messages:
+  no-permission: "<red>You don't have permission to use this cutscene."
+  usage: "<red>Usage: /ban <player> <reason> <cutscene>"
+  target-offline: "<red>That player is not online. Use a plain /ban for offline players."
+  self: "<red>You cannot execute yourself."
+  exempt: "<red>That player cannot be banned."
+  busy: "<red>A cutscene is already running for you or that player."
+  no-ground: "<red>The target must be standing on solid ground."
+  different-world: "<red>You and the target must be in the same world for this cutscene."
+  intro: "<dark_red><bold>⚖</bold> <gray><executor></gray> is leading <red><player></red> to the guillotine..."
+  sentence: "<dark_red><bold>⚖</bold> <gray><executor></gray> reads the sentence: <white><reason></white>"
+  executed: "<dark_red><bold>☠</bold> <red><player></red> <gray>has been executed by</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  title: "<dark_red><bold>JUDGMENT"
+  subtitle: "<red><player></red> <gray>- <reason>"
+  archer-intro: "<gold><bold>»</bold> <gray><executor></gray> draws a bow on <red><player></red>..."
+  archer-sentence: "<gold><bold>»</bold> <gray><executor></gray> takes aim: <white><reason></white>"
+  archer-executed: "<gold><bold>☠</bold> <red><player></red> <gray>was shot down by</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  archer-title: "<gold><bold>ONE SHOT"
+  archer-subtitle: "<red><player></red> <gray>- <reason>"
+  meteor-intro: "<red><bold>☄</bold> <gray><executor></gray> calls down the heavens upon <red><player></red>..."
+  meteor-sentence: "<red><bold>☄</bold> <gray><executor></gray> decrees: <white><reason></white>"
+  meteor-executed: "<red><bold>☠</bold> <red><player></red> <gray>was obliterated by</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  meteor-title: "<red><bold>EXTINCTION"
+  meteor-subtitle: "<red><player></red> <gray>- <reason>"
+  smite-intro: "<yellow><bold>⚡</bold> <gray><executor></gray> calls the storm down upon <red><player></red>..."
+  smite-sentence: "<yellow><bold>⚡</bold> <gray><executor></gray> judges: <white><reason></white>"
+  smite-executed: "<yellow><bold>☠</bold> <red><player></red> <gray>was struck down by the heavens for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  smite-title: "<yellow><bold>SMITE"
+  smite-subtitle: "<red><player></red> <gray>- <reason>"
+  warden-intro: "<dark_aqua><bold>☣</bold> <gray><executor></gray> awakens something in the deep for <red><player></red>..."
+  warden-sentence: "<dark_aqua><bold>☣</bold> <gray><executor></gray> whispers: <white><reason></white>"
+  warden-executed: "<dark_aqua><bold>☠</bold> <red><player></red> <gray>was erased by the Warden for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  warden-title: "<dark_aqua><bold>THE WARDEN"
+  warden-subtitle: "<red><player></red> <gray>- <reason>"
+  blackhole-intro: "<dark_purple><bold>●</bold> <gray><executor></gray> tears open the void above <red><player></red>..."
+  blackhole-sentence: "<dark_purple><bold>●</bold> <gray><executor></gray> whispers: <white><reason></white>"
+  blackhole-executed: "<dark_purple><bold>☠</bold> <red><player></red> <gray>was swallowed by the void for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  blackhole-title: "<dark_purple><bold>EVENT HORIZON"
+  blackhole-subtitle: "<red><player></red> <gray>- <reason>"
+  anvil-intro: "<gray><bold>⚒</bold> <gray><executor></gray> looks up. <red><player></red> should too..."
+  anvil-sentence: "<gray><bold>⚒</bold> <gray><executor></gray> announces: <white><reason></white>"
+  anvil-executed: "<gray><bold>☠</bold> <red><player></red> <gray>was flattened by an anvil for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  anvil-title: "<gray><bold>ACME ANVIL"
+  anvil-subtitle: "<red><player></red> <gray>- <reason>"
+  ascension-intro: "<gold><bold>✦</bold> <gray><executor></gray> opens the heavens for <red><player></red>..."
+  ascension-sentence: "<gold><bold>✦</bold> <gray><executor></gray> proclaims: <white><reason></white>"
+  ascension-executed: "<gold><bold>☠</bold> <red><player></red> <gray>ascended to the heavens for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  ascension-title: "<gold><bold>ASCENSION"
+  ascension-subtitle: "<red><player></red> <gray>- <reason>"
+  tornado-intro: "<gray><bold>🌪</bold> <gray><executor></gray> summons a storm around <red><player></red>..."
+  tornado-sentence: "<gray><bold>🌪</bold> <gray><executor></gray> declares: <white><reason></white>"
+  tornado-executed: "<gray><bold>☠</bold> <red><player></red> <gray>was blown away for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  tornado-title: "<gray><bold>TWISTER"
+  tornado-subtitle: "<red><player></red> <gray>- <reason>"
+  fireworks-intro: "<light_purple><bold>✺</bold> <gray><executor></gray> prepares a send-off for <red><player></red>..."
+  fireworks-sentence: "<light_purple><bold>✺</bold> <gray><executor></gray> announces: <white><reason></white>"
+  fireworks-executed: "<light_purple><bold>☠</bold> <red><player></red> <gray>was sent off with a bang for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  fireworks-title: "<light_purple><bold>GRAND FINALE"
+  fireworks-subtitle: "<red><player></red> <gray>- <reason>"
+  freeze-intro: "<aqua><bold>❄</bold> <gray><executor></gray> brings the cold upon <red><player></red>..."
+  freeze-sentence: "<aqua><bold>❄</bold> <gray><executor></gray> decrees: <white><reason></white>"
+  freeze-executed: "<aqua><bold>☠</bold> <red><player></red> <gray>was shattered by the cold for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  freeze-title: "<aqua><bold>ABSOLUTE ZERO"
+  freeze-subtitle: "<red><player></red> <gray>- <reason>"
+  tusk-intro: "<#ff7aa8><bold>♞</bold> <gray><executor></gray> starts the golden rotation on <red><player></red>..."
+  tusk-sentence: "<#ff7aa8><bold>♞</bold> <gray><executor></gray> whispers: <white><reason></white>"
+  tusk-executed: "<#ff7aa8><bold>☠</bold> <red><player></red> <gray>was sent flying by Tusk ACT 4 for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  tusk-title: "<#ff7aa8><bold>TUSK ACT 4"
+  tusk-subtitle: "<red><player></red> <gray>- <reason>"
+  ghast-intro: "<white><bold>☁</bold> <gray><executor></gray> lures the ghasts toward <red><player></red>..."
+  ghast-sentence: "<white><bold>☁</bold> <gray><executor></gray> whispers: <white><reason></white>"
+  ghast-executed: "<white><bold>☠</bold> <red><player></red> <gray>was fireballed by the ghasts for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  ghast-title: "<white><bold>GHAST VOLLEY"
+  ghast-subtitle: "<red><player></red> <gray>- <reason>"
+  enderdragon-intro: "<dark_purple><bold>🐉</bold> <gray><executor></gray> summons the Ender Dragon upon <red><player></red>..."
+  enderdragon-sentence: "<dark_purple><bold>🐉</bold> <gray><executor></gray> commands: <white><reason></white>"
+  enderdragon-executed: "<dark_purple><bold>☠</bold> <red><player></red> <gray>was breathed out of existence by the Ender Dragon for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  enderdragon-title: "<dark_purple><bold>THE ENDER DRAGON"
+  enderdragon-subtitle: "<red><player></red> <gray>- <reason>"
+  no-space: "<red>There is not enough free space above the target for this cutscene."
+  elytramace-intro: "<aqua><bold>✈</bold> <gray><executor></gray> summons <gold>Wemmbu</gold> to hunt <red><player></red>..."
+  elytramace-sentence: "<aqua><bold>✈</bold> <gray><executor></gray> gives the order: <white><reason></white>"
+  elytramace-executed: "<aqua><bold>☠</bold> <red><player></red> <gray>was mace-smashed by</gray> <gold>Wemmbu</gold> <gray>for</gray> <red><executor></red><gray>.</gray> <dark_gray>(<reason>)</dark_gray>"
+  elytramace-title: "<aqua><bold>ELYTRA MACE"
+  elytramace-subtitle: "<red><player></red> <gray>- <reason>"
+  frozen: "<red>You can't do that right now."
+  players-only: "<red>Only players can open the ban panel."
+  unknown-cutscene: "<red>That cutscene does not exist."
+  panel-no-permission: "<red>ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜᴇ ʙᴀɴ ᴘᴀɴᴇʟ."
+  panel-no-players: "<red>ᴛʜᴇʀᴇ ɪꜱ ɴᴏʙᴏᴅʏ ᴏɴʟɪɴᴇ ᴛʜᴀᴛ ʏᴏᴜ ᴄᴀɴ ʙᴀɴ."
+  panel-title: "<dark_red><bold>ᴀᴅᴍɪɴ ᴘᴀɴᴇʟ"
+  panel-pick-body: "<gray>ꜱᴇʟᴇᴄᴛ ᴀ ᴘʟᴀʏᴇʀ."
+  panel-menu-body: "<gray>ᴡʜᴀᴛ ᴅᴏ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴏ?"
+  panel-punishments: "<green>ᴜɴʙᴀɴ / ᴜɴᴍᴜᴛᴇ / ᴜɴᴊᴀɪʟ"
+  panel-punish-body: "<gray>ᴘɪᴄᴋ ᴡʜᴀᴛ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴᴅᴏ."
+  panel-list-body-unban: "<gray>ᴄʟɪᴄᴋ ᴀ ᴘʟᴀʏᴇʀ ᴛᴏ ᴜɴʙᴀɴ ᴛʜᴇᴍ."
+  panel-list-body-unmute: "<gray>ᴄʟɪᴄᴋ ᴀ ᴘʟᴀʏᴇʀ ᴛᴏ ᴜɴᴍᴜᴛᴇ ᴛʜᴇᴍ."
+  panel-list-body-unjail: "<gray>ᴄʟɪᴄᴋ ᴀ ᴘʟᴀʏᴇʀ ᴛᴏ ʀᴇʟᴇᴀꜱᴇ ᴛʜᴇᴍ ꜰʀᴏᴍ ᴊᴀɪʟ."
+  panel-nobody-unban: "<red>ɴᴏʙᴏᴅʏ ɪꜱ ʙᴀɴɴᴇᴅ."
+  panel-nobody-unmute: "<red>ɴᴏʙᴏᴅʏ ɪꜱ ᴍᴜᴛᴇᴅ."
+  panel-nobody-unjail: "<red>ɴᴏʙᴏᴅʏ ɪꜱ ᴊᴀɪʟᴇᴅ."
+  panel-cat-unban: "<green>ᴜɴʙᴀɴ"
+  panel-cat-unmute: "<green>ᴜɴᴍᴜᴛᴇ"
+  panel-cat-unjail: "<green>ᴜɴᴊᴀɪʟ"
+  panel-already-muted: "<red>ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴍᴜᴛᴇᴅ."
+  panel-already-jailed: "<red>ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴊᴀɪʟᴇᴅ."
+  panel-not-muted: "<red>ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ɴᴏᴛ ᴍᴜᴛᴇᴅ ᴀɴʏᴍᴏʀᴇ."
+  panel-not-jailed: "<red>ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ɴᴏᴛ ᴊᴀɪʟᴇᴅ ᴀɴʏᴍᴏʀᴇ."
+  panel-title-ban: "<dark_red><bold>ʙᴀɴ"
+  panel-title-kick: "<gold><bold>ᴋɪᴄᴋ"
+  panel-title-mute: "<yellow><bold>ᴍᴜᴛᴇ"
+  panel-title-jail: "<gray><bold>ᴊᴀɪʟ"
+  panel-body-ban: "<gray>ɢɪᴠᴇ ᴀ ʀᴇᴀꜱᴏɴ, ᴘɪᴄᴋ ᴀ ᴄᴜᴛꜱᴄᴇɴᴇ ᴀɴᴅ ʜᴏᴡ ʟᴏɴɢ ᴛʜᴇ ʙᴀɴ ʟᴀꜱᴛꜱ."
+  panel-body-kick: "<gray>ɢɪᴠᴇ ᴀ ʀᴇᴀꜱᴏɴ ꜰᴏʀ ᴛʜᴇ ᴋɪᴄᴋ."
+  panel-body-mute: "<gray>ɢɪᴠᴇ ᴀ ʀᴇᴀꜱᴏɴ ᴀɴᴅ ᴘɪᴄᴋ ʜᴏᴡ ʟᴏɴɢ ᴛʜᴇʏ ꜱᴛᴀʏ ᴍᴜᴛᴇᴅ."
+  panel-body-jail: "<gray>ᴘɪᴄᴋ ᴀ ᴊᴀɪʟ ᴀɴᴅ ʜᴏᴡ ʟᴏɴɢ ᴛʜᴇʏ ꜱᴛᴀʏ ᴛʜᴇʀᴇ."
+  panel-cat-ban: "<red>ʙᴀɴ"
+  panel-cat-kick: "<gold>ᴋɪᴄᴋ"
+  panel-cat-mute: "<yellow>ᴍᴜᴛᴇ"
+  panel-cat-jail: "<gray>ᴊᴀɪʟ"
+  panel-confirm-ban: "<red>ʙᴀɴ"
+  panel-confirm-kick: "<gold>ᴋɪᴄᴋ"
+  panel-confirm-mute: "<yellow>ᴍᴜᴛᴇ"
+  panel-confirm-jail: "<gray>ᴊᴀɪʟ"
+  panel-ban-duration: "ʙᴀɴ ᴅᴜʀᴀᴛɪᴏɴ"
+  panel-mute-duration: "ᴍᴜᴛᴇ ᴅᴜʀᴀᴛɪᴏɴ"
+  panel-jail-duration: "ᴊᴀɪʟ ᴛɪᴍᴇ"
+  panel-jail: "ᴊᴀɪʟ"
+  panel-permanent: "ᴘᴇʀᴍᴀɴᴇɴᴛ"
+  panel-done: "<green><action> <green>ᴀᴘᴘʟɪᴇᴅ ᴛᴏ <white><player></white>."
+  panel-no-jails: "<red>ɴᴏ ᴊᴀɪʟ ɪꜱ ꜱᴇᴛ ᴜᴘ. ᴄʀᴇᴀᴛᴇ ᴏɴᴇ ᴡɪᴛʜ /ꜱᴇᴛᴊᴀɪʟ <name> ꜰɪʀꜱᴛ."
+  panel-needs-essentials: "<red>ᴛʜɪꜱ ᴀᴄᴛɪᴏɴ ɴᴇᴇᴅꜱ ᴇꜱꜱᴇɴᴛɪᴀʟꜱx."
+  panel-invalid-duration: "<red>ᴛʜᴀᴛ ᴅᴜʀᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ᴀʟʟᴏᴡᴇᴅ."
+  panel-selected: "<gray>ʙᴀɴɴɪɴɢ: <white><player>"
+  panel-reason: "ʀᴇᴀꜱᴏɴ"
+  panel-cutscene: "ᴄᴜᴛꜱᴄᴇɴᴇ (ʙᴀɴ, ᴋɪᴄᴋ)"
+  panel-none: "ɴᴏ ᴄᴜᴛꜱᴄᴇɴᴇ (ɪɴꜱᴛᴀɴᴛ ʙᴀɴ)"
+  panel-back: "ʙᴀᴄᴋ"
+  panel-cancel: "ᴄᴀɴᴄᴇʟ"
